@@ -1,0 +1,24 @@
+title: "Kermeta Languages Family"
+description: "Landing site for Kermeta, K3-lang, ALE, and Melange"
+baseurl: ""
+url: "https://www.kermeta.org"
+
+theme: null
+markdown: kramdown
+
+# Navigation (custom)
+navigation:
+  - name: "Home"
+    link: "/"
+  - name: "Classic (Kermeta 1 & 2)"
+    link: "/classic/"
+  - name: "K3-lang"
+    link: "/k3-lang/"
+  - name: "ALE-lang"
+    link: "/ale-lang/"
+  - name: "Melange-lang"
+    link: "/melange-lang/"
+
+exclude:
+  - README.md
+  - Gemfile*
